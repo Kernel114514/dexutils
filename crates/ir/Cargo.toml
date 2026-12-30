@@ -1,0 +1,13 @@
+[package]
+name = "dexutils-ir"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Backend-agnostic register TAC IR, CFG, SSA, type inference, and compiler provenance"
+
+[dependencies]
+dexutils-dex.workspace = true
+
+[lints]
+workspace = true

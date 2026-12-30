@@ -1,0 +1,14 @@
+[package]
+name = "dexutils-resugar"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Evidence-gated reverse-order desugaring passes for DEX IR"
+
+[dependencies]
+dexutils-dex.workspace = true
+dexutils-ir.workspace = true
+
+[lints]
+workspace = true

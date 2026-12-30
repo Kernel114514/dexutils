@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
-description = "CLI frontend for dexutils DEX parsing and smali disassembly"
+description = "CLI frontend for dexutils"
 
 [[bin]]
 name = "dexutils"
@@ -13,6 +13,9 @@ path = "src/main.rs"
 [dependencies]
 dexutils-dex.workspace = true
 dexutils-smali.workspace = true
+dexutils-ir.workspace = true
+dexutils-resugar.workspace = true
+dexutils-java.workspace = true
 clap.workspace = true
 
 [lints]

@@ -104,12 +104,39 @@ version = "0.1.0"
 dependencies = [
  "clap",
  "dexutils-dex",
+ "dexutils-ir",
+ "dexutils-java",
+ "dexutils-resugar",
  "dexutils-smali",
 ]
 
 [[package]]
 name = "dexutils-dex"
 version = "0.1.0"
+
+[[package]]
+name = "dexutils-ir"
+version = "0.1.0"
+dependencies = [
+ "dexutils-dex",
+]
+
+[[package]]
+name = "dexutils-java"
+version = "0.1.0"
+dependencies = [
+ "dexutils-dex",
+ "dexutils-ir",
+ "dexutils-resugar",
+]
+
+[[package]]
+name = "dexutils-resugar"
+version = "0.1.0"
+dependencies = [
+ "dexutils-dex",
+ "dexutils-ir",
+]
 
 [[package]]
 name = "dexutils-smali"

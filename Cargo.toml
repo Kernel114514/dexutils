@@ -3,6 +3,9 @@ resolver = "3"
 members = [
     "crates/dex",
     "crates/smali",
+    "crates/ir",
+    "crates/resugar",
+    "crates/java",
     "crates/cli",
 ]
 
@@ -15,6 +18,9 @@ license = "AGPL-3.0-or-later"
 [workspace.dependencies]
 dexutils-dex = { path = "crates/dex" }
 dexutils-smali = { path = "crates/smali" }
+dexutils-ir = { path = "crates/ir" }
+dexutils-resugar = { path = "crates/resugar" }
+dexutils-java = { path = "crates/java" }
 clap = { version = "4", features = ["derive"] }
 
 [workspace.lints.rust]
