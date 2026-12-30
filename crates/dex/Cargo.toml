@@ -1,0 +1,10 @@
+[package]
+name = "dexutils-dex"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Zero-dependency Android DEX (v035-v041) parser and version-agnostic semantic model"
+
+[lints]
+workspace = true

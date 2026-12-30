@@ -1,0 +1,26 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/dex",
+    "crates/smali",
+    "crates/cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "AGPL-3.0-or-later"
+
+[workspace.dependencies]
+dexutils-dex = { path = "crates/dex" }
+dexutils-smali = { path = "crates/smali" }
+clap = { version = "4", features = ["derive"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "warn"

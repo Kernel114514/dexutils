@@ -1,0 +1,19 @@
+[package]
+name = "dexutils"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "CLI frontend for dexutils DEX parsing and smali disassembly"
+
+[[bin]]
+name = "dexutils"
+path = "src/main.rs"
+
+[dependencies]
+dexutils-dex.workspace = true
+dexutils-smali.workspace = true
+clap.workspace = true
+
+[lints]
+workspace = true
